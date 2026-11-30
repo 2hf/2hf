@@ -15,7 +15,7 @@ I'm a hands‑on developer based in Finland, focused on practical systems, tooli
 - **Project graph:** an interactive view of projects, knowledge, skills and task handoffs.
 - **Stack:** C++23, Win32/GDI, llama.cpp, nlohmann/json, CMake.
 - Example photo (older development version):
-  <img width="1365" height="719" alt="image" src="https://github.com/user-attachments/assets/59ca1d62-02fa-4b6b-829a-b9001f305333" />
+<img width="1365" height="718" alt="image" src="https://github.com/user-attachments/assets/ea35643e-f538-4407-8fb2-f001a84000a3" />
 
 ## 📊 Commit Activity
 
