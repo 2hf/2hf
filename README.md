@@ -14,7 +14,7 @@ I'm a hands‑on developer based in Finland, focused on practical systems, tooli
 - **Knowledge and skills:** plain `.md` notes for project facts and step-by-step procedures. They are retrieved by keyword, with no vector database.
 - **Project graph:** an interactive view of projects, knowledge, skills and task handoffs.
 - **Stack:** C++23, Win32/GDI, llama.cpp, nlohmann/json, CMake.
-- Example photo (older development version):
+- Example photo (older development version, ran on Dell Latitude 5480 16gb/i5-6400u):
 <img width="1365" height="718" alt="image" src="https://github.com/user-attachments/assets/ea35643e-f538-4407-8fb2-f001a84000a3" />
 
 ## 📊 Commit Activity
